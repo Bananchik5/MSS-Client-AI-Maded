@@ -1,0 +1,88 @@
+{
+  "theme": "dark",
+  "language": "ru",
+  "threads": 50,
+  "timeout_ms": 1000,
+  "retries": 2,
+  "download_threads": 5,
+  "ram_cache_mb": 256,
+  "autosave": true,
+  "crash_recovery": true,
+  "notifications": true,
+  "scanner": {
+    "default_ports": "25565",
+    "auto_threads": true,
+    "live_refresh_ms": 4000,
+    "live_workers": 100
+  },
+  "downloader": {
+    "minecraft_version": "1.20.1",
+    "loader": "fabric",
+    "duplicate_action": "skip",
+    "install_deps": true,
+    "fuzzy_threshold": 0.35,
+    "retry_downloads": 3,
+    "mods_output_dir": "C:\\Users\\Bananchik\\minecraft-toolkit\\mods",
+    "sources": {
+      "modrinth": true,
+      "curseforge": false,
+      "slug_direct": true,
+      "fuzzy_search": true
+    },
+    "custom_loaders": [],
+    "custom_sources": [
+      {
+        "name": "MyAPI",
+        "enabled": true,
+        "search_url": "https://api.modrinth.com/v2/search?query={query}",
+        "hits_path": "hits"
+      }
+    ]
+  },
+  "chat": {
+    "username": "player-73f7",
+    "device_id": "mtu-50391513b0c6",
+    "device_fingerprint": "50391513b0c6c520",
+    "bio": "",
+    "avatar": "",
+    "peers": {},
+    "groups": {},
+    "unread": {},
+    "topic": "minecraft-servers-scaner",
+    "enable_lan": true,
+    "enable_ntfy": true,
+    "options": {
+      "timestamp_format": "%H:%M",
+      "font_size": 12,
+      "message_wrap": 760,
+      "jitsi_server": "https://meet.jit.si",
+      "jitsi_room_prefix": "MSSClient",
+      "chat_device_id": "mtu-50391513b0c6",
+      "voice_max_seconds": 120,
+      "media_max_mb": 15,
+      "notify_dm": true,
+      "notify_group": true,
+      "notify_room": false,
+      "notify_calls": true,
+      "notify_sound": true,
+      "notify_desktop": true,
+      "notify_only_unfocused": true,
+      "show_timestamps": true,
+      "show_avatars": true,
+      "show_bio_inline": true,
+      "enter_to_send": true,
+      "sound_on_send": false,
+      "save_dm_history": true,
+      "save_group_history": true,
+      "auto_join_calls": false,
+      "call_embed_in_tab": true,
+      "call_window_fallback": true,
+      "call_video_default": false
+    }
+  },
+  "exclude_hosts": [
+    "aternos",
+    "minehut",
+    "localhost"
+  ]
+}
